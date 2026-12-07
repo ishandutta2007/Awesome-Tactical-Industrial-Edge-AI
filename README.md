@@ -76,7 +76,7 @@ The **Tactical & Industrial Edge AI** market is estimated at **$15–25B globall
 
 ## 🌟 Open-Source GitHub Projects
 
-| Repo | Stars | Description |
+| Repo | GitHub_Stars | Description |
 |------|-------|-------------|
 | [ONNX Runtime](https://github.com/microsoft/onnxruntime) | [![Stars](https://img.shields.io/github/stars/microsoft/onnxruntime?style=social&color=white)](https://github.com/microsoft/onnxruntime/stargazers) | Cross-platform, high-performance open-source inference engine accelerating ONNX models across edge CPUs, GPUs, and NPUs (TensorRT, OpenVINO, CoreML, QNN). |
 | [OpenVINO](https://github.com/openvinotoolkit/openvino) | [![Stars](https://img.shields.io/github/stars/openvinotoolkit/openvino?style=social&color=white)](https://github.com/openvinotoolkit/openvino/stargazers) | Open-source toolkit by Intel for optimizing, quantizing, and deploying deep learning models across edge CPUs, integrated GPUs, and VPUs/NPUs with minimal latency. |
@@ -101,7 +101,7 @@ The **Tactical & Industrial Edge AI** market is estimated at **$15–25B globall
 
 ### 📦 Additional Strong Open-Source Options
 
-| Repo | Stars | Description |
+| Repo | GitHub_Stars | Description |
 |------|-------|-------------|
 | [MediaPipe](https://github.com/google-ai-edge/mediapipe) | [![Stars](https://img.shields.io/github/stars/google-ai-edge/mediapipe?style=social&color=white)](https://github.com/google-ai-edge/mediapipe/stargazers) | Cross-platform, real-time on-device vision, audio, and gesture perception pipelines. |
 | [Whisper.cpp](https://github.com/ggerganov/whisper.cpp) | [![Stars](https://img.shields.io/github/stars/ggerganov/whisper.cpp?style=social&color=white)](https://github.com/ggerganov/whisper.cpp/stargazers) | Offline, low-footprint C/C++ automatic speech recognition and tactical voice command transcription at the edge. |
